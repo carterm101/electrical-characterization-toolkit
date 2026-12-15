@@ -1,0 +1,11 @@
+ELECTRICAL VALIDATION REPORT
+=============================================
+Frequency samples: 1001
+Theoretical cutoff: 1591.549431 Hz
+Simulated cutoff: 1591.525050 Hz
+Cutoff error: 0.00153189%
+Mean gain error: 1.3844469631e-14 dB
+Maximum gain error: 7.8159700934e-14 dB
+Mean phase error: 2.1434402704e-14 degrees
+Maximum phase error: 1.4921397451e-13 degrees
+Validation: PASS

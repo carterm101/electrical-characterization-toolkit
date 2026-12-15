@@ -1,0 +1,13 @@
+COMPONENT TOLERANCE ANALYSIS
+=============================================
+Monte Carlo trials: 10000
+Nominal cutoff: 1591.55 Hz
+Lower specification: 1511.97 Hz
+Upper specification: 1671.13 Hz
+Mean cutoff: 1597.74 Hz
+Standard deviation: 103.42 Hz
+Minimum cutoff: 1379.40 Hz
+Maximum cutoff: 1856.24 Hz
+Passing circuits: 4988
+Failing circuits: 5012
+Estimated yield: 49.88%

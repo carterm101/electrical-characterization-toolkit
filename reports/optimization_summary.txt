@@ -1,0 +1,9 @@
+CIRCUIT DESIGN OPTIMIZATION REPORT
+=============================================
+Design combinations: 9
+Total trials: 90000
+Baseline yield: 49.88%
+Optimized yield: 100.00%
+Yield improvement: 50.12 percentage points
+Best resistor tolerance: 1%
+Best capacitor tolerance: 1%
